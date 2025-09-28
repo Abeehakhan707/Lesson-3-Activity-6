@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hello World!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 class="title">Hello World!</h1>
+    <p id="demo">this is paragraph</p>
+    <p id="demo2">hello world</p>
+    <p id="add" style="color: purple;">the sum of number is</p>
+    <p id="add2" style="color:rgb(155, 28, 98);">the sum of number is</p>
+    <p id="subtract" style="color: green;">the difference between the numbers is</p>
+    <p id="multiply" style="color: blue;">the product of the numbers is</p>
+    <p id="divide" style="color: orangered;">the result of the number is </p>
+
+    <script>
+        // Changing innerHTML of paragraphs
+        document.getElementById("demo2").innerHTML = "bye world";
+        document.getElementById("demo").innerHTML = "good bye";
+
+        // Addition
+        var number1 = 10;
+        var number2 = 20;
+        document.getElementById("add").innerHTML = "the sum of numbers is " + (number1 + number2);
+
+        var c = 12;
+        var b = 4;
+        document.getElementById("add2").innerHTML = "the sum of numbers is " + (c + b);
+
+        // Subtraction
+        var number3 = 25;
+        var number4 = 67;
+        document.getElementById("subtract").innerHTML = "the difference of numbers is " + (number3 - number4);
+
+        // Multiplication
+        var number5 = 15;
+        var number6 = 5;
+        document.getElementById("multiply").innerHTML = "the product of the numbers is " + (number5 * number6);
+
+        // Division
+        var numberA = 5;
+        var numberB = 49;
+        document.getElementById("divide").innerHTML = "the result of division is " + (numberA / numberB);
+    </script>
+</body>
+</html>
+
+
+
+
